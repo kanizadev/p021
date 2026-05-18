@@ -1,0 +1,30 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "nfc-attendance-4066f",
+          "appId": "1:118600091926:android:bd1b94b7ffc60403dce837",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "nfc-attendance-4066f",
+          "configurations": {
+            "android": "1:118600091926:android:bd1b94b7ffc60403dce837",
+            "ios": "1:118600091926:ios:1940e3c68deaf3f6dce837",
+            "web": "1:118600091926:web:e23a17ed45308b1edce837"
+          }
+        }
+      }
+    }
+  }
+}

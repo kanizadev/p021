@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    match /admins/{uid} {
+      allow read: if request.auth.uid == uid;
+      // One-time bootstrap: signed-in user may create only their own admin doc.
+      allow create: if request.auth.uid == uid
+        && request.resource.data.role == 'admin'
+        && request.resource.data.email is string;
+      allow update, delete: if false;
+    }
+
+    match /users/{userId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+
+    match /attendance/{attendanceId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+
+    match /sessions/{sessionId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+  }
+}

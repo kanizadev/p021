@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118600091926",
+    "project_id": "nfc-attendance-4066f",
+    "storage_bucket": "nfc-attendance-4066f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118600091926:android:bd1b94b7ffc60403dce837",
+        "android_client_info": {
+          "package_name": "com.youthforagreenearth.green_genesis_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0JpjoZUJouCZ0Z1smLdtAkRxXh5swge4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
